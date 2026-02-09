@@ -1,4 +1,4 @@
-// Mock data for Fit for Fitness gym website
+// Mock data for Fit Planet gym website
 
 export const SITE_DATA = {
   hero: {
@@ -6,7 +6,7 @@ export const SITE_DATA = {
     subtitle: "ELEVATE YOUR MIND",
     description: "Join the ultimate fitness community where champions are made",
     cta: "START YOUR JOURNEY",
-    image: "https://images.unsplash.com/photo-1637666067348-7303e7007363"
+    image: "https://images.unsplash.com/photo-1605296867724-fa87a8ef53fd"
   },
   
   whyChooseUs: [
@@ -84,7 +84,7 @@ export const SITE_DATA = {
       name: "ALEX RODRIGUEZ",
       specialization: "Strength & Conditioning",
       experience: "8 Years Experience",
-      image: "https://images.unsplash.com/photo-1704223523169-52feeed90365",
+      image: "https://images.unsplash.com/photo-1483721310020-03333e577078",
       bio: "Former athlete specializing in powerlifting and functional training"
     },
     {
@@ -92,7 +92,7 @@ export const SITE_DATA = {
       name: "SARAH MITCHELL",
       specialization: "HIIT & Cardio Expert",
       experience: "6 Years Experience",
-      image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b",
+      image: "https://images.unsplash.com/photo-1517438984742-1262db08379e",
       bio: "Marathon runner and certified group fitness instructor"
     },
     {
@@ -100,7 +100,7 @@ export const SITE_DATA = {
       name: "MARCUS JOHNSON",
       specialization: "Bodybuilding & Nutrition",
       experience: "10 Years Experience",
-      image: "https://images.unsplash.com/photo-1584466977773-e625c37cdd50",
+      image: "https://images.unsplash.com/photo-1605296867724-fa87a8ef53fd",
       bio: "Professional bodybuilder and certified nutritionist"
     },
     {
@@ -108,7 +108,7 @@ export const SITE_DATA = {
       name: "PRIYA SHARMA",
       specialization: "Yoga & Flexibility",
       experience: "7 Years Experience",
-      image: "https://images.pexels.com/photos/4854267/pexels-photo-4854267.jpeg",
+      image: "https://images.unsplash.com/photo-1522898467493-49726bf28798",
       bio: "Certified yoga instructor specializing in mobility and recovery"
     }
   ],
@@ -179,20 +179,20 @@ export const SITE_DATA = {
   ],
 
   gallery: [
-    { id: 1, image: "https://images.unsplash.com/photo-1571388072750-31a921b3d900", alt: "Cardio Training" },
-    { id: 2, image: "https://images.unsplash.com/photo-1644177982918-7c4474652dc0", alt: "Cycling Studio" },
-    { id: 3, image: "https://images.unsplash.com/photo-1590240092079-a7f1957bb6eb", alt: "Weight Training" },
-    { id: 4, image: "https://images.unsplash.com/photo-1540497077202-7c8a3999166f", alt: "Spin Bikes" },
-    { id: 5, image: "https://images.unsplash.com/photo-1578874691223-64558a3ca096", alt: "Treadmill Zone" },
-    { id: 6, image: "https://images.unsplash.com/photo-1766287453739-c3ffc3f37d05", alt: "Strength Training" },
-    { id: 7, image: "https://images.unsplash.com/photo-1623428455276-c5243d302dbe", alt: "Kettlebell Workout" },
-    { id: 8, image: "https://images.unsplash.com/photo-1620188500179-32ac33c60848", alt: "Barbell Training" },
-    { id: 9, image: "https://images.pexels.com/photos/7697834/pexels-photo-7697834.jpeg", alt: "Group Training" },
-    { id: 10, image: "https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg", alt: "Modern Equipment" }
+    { id: 1, image: "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2", alt: "Workout Equipment" },
+    { id: 2, image: "https://images.unsplash.com/photo-1591291621060-89264efbeaed", alt: "Exercise Mat & Weights" },
+    { id: 3, image: "https://images.unsplash.com/photo-1558017487-06bf9f82613a", alt: "Dumbbells & Nutrition" },
+    { id: 4, image: "https://images.unsplash.com/photo-1584827387150-8ae4caebe906", alt: "Strength Equipment" },
+    { id: 5, image: "https://images.unsplash.com/photo-1518644961665-ed172691aaa1", alt: "Partner Training" },
+    { id: 6, image: "https://images.unsplash.com/photo-1758520705189-a6b56a7ae832", alt: "Outdoor Running" },
+    { id: 7, image: "https://images.unsplash.com/photo-1517438984742-1262db08379e", alt: "Athletic Performance" },
+    { id: 8, image: "https://images.unsplash.com/photo-1669989179336-b2234d2878df", alt: "Training Session" },
+    { id: 9, image: "https://images.unsplash.com/photo-1522898467493-49726bf28798", alt: "Functional Training" },
+    { id: 10, image: "https://images.unsplash.com/photo-1483721310020-03333e577078", alt: "Workout Preparation" }
   ],
 
   about: {
-    mission: "At Fit for Fitness, we believe fitness is not just about physical transformation—it's about building confidence, discipline, and a lifestyle that lasts. Founded with a passion for helping people achieve their best selves, we've created a space where everyone from beginners to athletes can thrive.",
+    mission: "At Fit Planet, we believe fitness is not just about physical transformation—it's about building confidence, discipline, and a lifestyle that lasts. Founded with a passion for helping people achieve their best selves, we've created a space where everyone from beginners to athletes can thrive.",
     vision: "To become the leading fitness destination that empowers individuals to unlock their full potential through world-class facilities, expert guidance, and an inclusive community.",
     facilities: [
       "5000+ sq ft training area",
@@ -209,7 +209,7 @@ export const SITE_DATA = {
   contact: {
     address: "123 Fitness Street, Downtown District, City 400001",
     phone: "+91 98765 43210",
-    email: "info@fitforfitness.com",
+    email: "info@fitplanet.com",
     hours: "24/7 Access • Open Every Day",
     mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1841396435374!2d-73.98784368459395!3d40.748441779328135!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
   },
