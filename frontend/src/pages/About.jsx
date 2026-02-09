@@ -9,7 +9,7 @@ const About = () => {
       <section style={styles.hero}>
         <div style={styles.container}>
           <h1 className="heading-1" style={styles.pageTitle}>
-            ABOUT FIT FOR FITNESS
+            ABOUT FIT PLANET
           </h1>
           <p className="body-large" style={styles.heroText}>
             Where fitness meets community, and transformation becomes reality
