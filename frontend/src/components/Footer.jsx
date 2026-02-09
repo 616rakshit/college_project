@@ -9,7 +9,7 @@ const Footer = () => {
         <div style={styles.grid}>
           {/* About Section */}
           <div style={styles.section}>
-            <h3 style={styles.heading}>FIT FOR FITNESS</h3>
+            <h3 style={styles.heading}>FIT PLANET</h3>
             <p style={styles.text}>
               Transform your body, elevate your mind. Join the ultimate fitness community where champions are made.
             </p>
@@ -65,7 +65,7 @@ const Footer = () => {
 
         <div style={styles.bottom}>
           <p style={styles.copyright}>
-            © 2024 Fit for Fitness. All rights reserved.
+            © 2024 Fit Planet. All rights reserved.
           </p>
         </div>
       </div>
