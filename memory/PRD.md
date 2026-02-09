@@ -1,11 +1,11 @@
-# Fit for Fitness - Modern Gym Website
+# Fit Planet - Modern Gym Website
 **Product Requirements Document**
 
 ## Original Problem Statement
 Build a high-quality, visually appealing, and interactive gym website whose primary goal is to attract customers, improve online visibility, and strengthen digital marketing efforts. This is a marketing and branding platform, NOT a gym management system.
 
 ## Project Overview
-- **Product Name**: Fit for Fitness
+- **Product Name**: Fit Planet
 - **Type**: Marketing Website / Landing Page
 - **Tech Stack**: React, FastAPI, MongoDB
 - **Design System**: Neon-tech (Black bg #1a1c1b, Lime green accent #d9fb06)
