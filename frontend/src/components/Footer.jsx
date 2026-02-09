@@ -45,7 +45,8 @@ const Footer = () => {
             <div style={styles.contactList}>
               <div style={styles.contactItem}>
                 <MapPin size={18} color="#d9fb06" />
-                <span style={styles.contactText}>123 Fitness Street, Downtown District</span>
+                <span style={styles.contactText}>B-3/83, Laxmi Optical, Paschim Vihar, Delhi-110063
+                </span>
               </div>
               <div style={styles.contactItem}>
                 <Phone size={18} color="#d9fb06" />
@@ -53,11 +54,11 @@ const Footer = () => {
               </div>
               <div style={styles.contactItem}>
                 <Mail size={18} color="#d9fb06" />
-                <span style={styles.contactText}>info@fitforfitness.com</span>
+                <span style={styles.contactText}>info@fitplanet.com</span>
               </div>
               <div style={styles.contactItem}>
                 <Clock size={18} color="#d9fb06" />
-                <span style={styles.contactText}>24/7 Access • Open Every Day</span>
+                <span style={styles.contactText}>18 HRS Access • Open Every Day</span>
               </div>
             </div>
           </div>
@@ -69,8 +70,7 @@ const Footer = () => {
           </p>
         </div>
       </div>
-    </footer>
-  );
+    </footer>);
 };
 
 const styles = {
