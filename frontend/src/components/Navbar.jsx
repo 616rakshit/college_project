@@ -7,14 +7,14 @@ const Navbar = () => {
   const location = useLocation();
 
   const navLinks = [
-    { name: 'HOME', path: '/' },
-    { name: 'ABOUT', path: '/about' },
-    { name: 'MEMBERSHIP', path: '/membership' },
-    { name: 'TRAINERS', path: '/trainers' },
-    { name: 'TIMETABLE', path: '/timetable' },
-    { name: 'GALLERY', path: '/gallery' },
-    { name: 'CONTACT', path: '/contact' }
-  ];
+  { name: 'HOME', path: '/' },
+  { name: 'ABOUT', path: '/about' },
+  { name: 'MEMBERSHIP', path: '/membership' },
+  { name: 'TRAINERS', path: '/trainers' },
+  { name: 'TIMETABLE', path: '/timetable' },
+  { name: 'GALLERY', path: '/gallery' },
+  { name: 'CONTACT', path: '/contact' }];
+
 
   const isActive = (path) => location.pathname === path;
 
@@ -23,55 +23,55 @@ const Navbar = () => {
       <div style={styles.container}>
         <Link to="/" style={styles.logo}>
           <Dumbbell size={32} color="#d9fb06" />
-          <span style={styles.logoText}>FIT FOR FITNESS</span>
+          <span style={styles.logoText}>FIT PLANET</span>
         </Link>
 
         {/* Desktop Navigation */}
         <div style={styles.desktopNav}>
-          {navLinks.map((link) => (
-            <Link
-              key={link.path}
-              to={link.path}
-              style={{
-                ...styles.navLink,
-                ...(isActive(link.path) ? styles.navLinkActive : {})
-              }}
-            >
+          {navLinks.map((link) =>
+          <Link
+            key={link.path}
+            to={link.path}
+            style={{
+              ...styles.navLink,
+              ...(isActive(link.path) ? styles.navLinkActive : {})
+            }}>
+
               {link.name}
             </Link>
-          ))}
+          )}
         </div>
 
         {/* Mobile Menu Button */}
         <button
           style={styles.mobileMenuButton}
           onClick={() => setIsOpen(!isOpen)}
-          aria-label="Toggle menu"
-        >
+          aria-label="Toggle menu">
+
           {isOpen ? <X size={28} color="#d9fb06" /> : <Menu size={28} color="#d9fb06" />}
         </button>
       </div>
 
       {/* Mobile Navigation */}
-      {isOpen && (
-        <div style={styles.mobileNav}>
-          {navLinks.map((link) => (
-            <Link
-              key={link.path}
-              to={link.path}
-              style={{
-                ...styles.mobileNavLink,
-                ...(isActive(link.path) ? styles.mobileNavLinkActive : {})
-              }}
-              onClick={() => setIsOpen(false)}
-            >
+      {isOpen &&
+      <div style={styles.mobileNav}>
+          {navLinks.map((link) =>
+        <Link
+          key={link.path}
+          to={link.path}
+          style={{
+            ...styles.mobileNavLink,
+            ...(isActive(link.path) ? styles.mobileNavLinkActive : {})
+          }}
+          onClick={() => setIsOpen(false)}>
+
               {link.name}
             </Link>
-          ))}
+        )}
         </div>
-      )}
-    </nav>
-  );
+      }
+    </nav>);
+
 };
 
 const styles = {
